@@ -1,0 +1,424 @@
+
+/* =========================================
+   NAILORA - ABOUT PAGE
+   DARK PLUM LUXURY THEME
+========================================= */
+
+.about-page {
+    background: #21131C;
+    color: #F6EAE5;
+    overflow: hidden;
+}
+
+/* =========================================
+   ABOUT HERO
+========================================= */
+
+.about-hero {
+    min-height: 460px;
+    background:
+        linear-gradient(
+            rgba(24, 13, 20, 0.72),
+            rgba(24, 13, 20, 0.82)
+        ),
+        url("https://images.unsplash.com/photo-1610992015732-2449b76344bc?w=1600")
+        center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 80px 20px;
+    position: relative;
+}
+
+.about-hero::after {
+    content: "";
+    position: absolute;
+    inset: 18px;
+    border: 1px solid rgba(214, 183, 121, 0.25);
+    pointer-events: none;
+}
+
+.about-hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 800px;
+}
+
+.about-hero-content span,
+.about-mission span {
+    color: #D6B779;
+    letter-spacing: 5px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.about-hero-content h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(43px, 6vw, 76px);
+    color: #FFF9F5;
+    margin: 24px 0;
+    line-height: 1.12;
+    font-weight: 400;
+}
+
+.about-hero-content p {
+    color: #E5D4D6;
+    font-size: 15px;
+    line-height: 1.9;
+    letter-spacing: 0.4px;
+    max-width: 600px;
+    margin: auto;
+}
+
+/* =========================================
+   ABOUT INTRODUCTION
+========================================= */
+
+.about-intro {
+    display: flex;
+    align-items: center;
+    gap: 85px;
+    padding: 115px 9%;
+    background: #21131C;
+}
+
+.about-image {
+    flex: 1;
+    position: relative;
+    padding: 0 18px 18px 0;
+}
+
+.about-image::before {
+    content: "";
+    position: absolute;
+    top: 22px;
+    left: 22px;
+    right: 0;
+    bottom: 0;
+    border: 1px solid #D6B779;
+    border-radius: 180px 180px 8px 8px;
+    opacity: 0.65;
+}
+
+.about-image img {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 180px 180px 8px 8px;
+    display: block;
+    filter: brightness(0.88);
+}
+
+.about-content {
+    flex: 1;
+}
+
+.about-label {
+    color: #D6B779;
+    font-size: 11px;
+    letter-spacing: 4px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.about-content h2,
+.about-why h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(34px, 4vw, 48px);
+    line-height: 1.2;
+    margin: 22px 0;
+    color: #FFF9F5;
+    font-weight: 400;
+}
+
+.about-content h2 span,
+.about-why h2 span {
+    color: #D6B779;
+    font-style: italic;
+}
+
+.about-content p {
+    color: #C7B2B9;
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 20px;
+}
+
+.about-btn {
+    display: inline-block;
+    background: #D6B779;
+    color: #21131C;
+    text-decoration: none;
+    padding: 15px 34px;
+    margin-top: 18px;
+    border: 1px solid #D6B779;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    transition: all 0.35s ease;
+}
+
+.about-btn:hover {
+    background: transparent;
+    color: #D6B779;
+    border-color: #D6B779;
+    transform: translateY(-3px);
+}
+
+/* =========================================
+   MISSION & VISION
+========================================= */
+
+.about-mission {
+    background:
+        linear-gradient(
+            135deg,
+            #351B27,
+            #24131D 65%,
+            #3B2430
+        );
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 75px;
+    padding: 100px 10%;
+    text-align: center;
+    position: relative;
+}
+
+.about-mission::before,
+.about-mission::after {
+    content: "";
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    border: 1px solid rgba(214, 183, 121, 0.25);
+}
+
+.about-mission::before {
+    top: 25px;
+    left: 25px;
+    border-right: none;
+    border-bottom: none;
+}
+
+.about-mission::after {
+    bottom: 25px;
+    right: 25px;
+    border-left: none;
+    border-top: none;
+}
+
+.about-mission h2 {
+    color: #FFF9F5;
+    font-family: Georgia, serif;
+    font-size: 38px;
+    font-weight: 400;
+    margin: 22px 0;
+}
+
+.about-mission p {
+    color: #CDBBC1;
+    line-height: 2;
+    font-size: 14px;
+    max-width: 470px;
+    margin: auto;
+}
+
+/* =========================================
+   WHY CHOOSE NAILORA
+========================================= */
+
+.about-why {
+    padding: 110px 8%;
+    text-align: center;
+    background: #180D14;
+}
+
+.about-why .about-label {
+    display: inline-block;
+}
+
+.about-why h2 {
+    margin: 20px 0 65px;
+}
+
+.about-features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.about-feature {
+    padding: 48px 28px;
+    background: linear-gradient(
+        145deg,
+        #2C1A25,
+        #21131C
+    );
+    border: 1px solid rgba(214, 183, 121, 0.17);
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.about-feature::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background: #D6B779;
+    transform: translateX(-50%);
+    transition: width 0.4s ease;
+}
+
+.about-feature:hover::before {
+    width: 75%;
+}
+
+.about-feature:hover {
+    transform: translateY(-10px);
+    border-color: rgba(214, 183, 121, 0.6);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+}
+
+.about-feature div {
+    color: #D6B779;
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+.about-feature h3 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    color: #FFF9F5;
+    font-weight: 400;
+    margin: 20px 0 15px;
+}
+
+.about-feature p {
+    color: #BDAAB2;
+    font-size: 13px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 992px) {
+    .about-intro {
+        gap: 45px;
+        padding: 85px 6%;
+    }
+
+    .about-image img {
+        height: 420px;
+    }
+
+    .about-mission {
+        gap: 40px;
+        padding: 85px 7%;
+    }
+
+    .about-features {
+        gap: 18px;
+    }
+
+    .about-feature {
+        padding: 38px 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .about-hero {
+        min-height: 380px;
+        padding: 65px 25px;
+    }
+
+    .about-hero::after {
+        inset: 12px;
+    }
+
+    .about-hero-content h1 {
+        font-size: 43px;
+    }
+
+    .about-intro {
+        flex-direction: column;
+        padding: 75px 7%;
+        gap: 45px;
+    }
+
+    .about-image {
+        width: 100%;
+    }
+
+    .about-image img {
+        height: 390px;
+    }
+
+    .about-content h2,
+    .about-why h2 {
+        font-size: 36px;
+    }
+
+    .about-mission {
+        grid-template-columns: 1fr;
+        gap: 55px;
+        padding: 75px 8%;
+    }
+
+    .about-mission h2 {
+        font-size: 33px;
+    }
+
+    .about-features {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .about-why {
+        padding: 80px 7%;
+    }
+
+    .about-why h2 {
+        margin-bottom: 40px;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-hero-content h1 {
+        font-size: 36px;
+    }
+
+    .about-hero-content p {
+        font-size: 13px;
+    }
+
+    .about-image img {
+        height: 320px;
+    }
+
+    .about-content h2,
+    .about-why h2 {
+        font-size: 31px;
+    }
+
+    .about-mission h2 {
+        font-size: 29px;
+    }
+
+    .about-feature {
+        padding: 35px 22px;
+    }
+}

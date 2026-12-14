@@ -1,0 +1,339 @@
+
+/* =========================================
+   NAILORA - LUXURY GALLERY
+========================================= */
+
+.gallery-page {
+    background: #21131C;
+    color: #F6EAE5;
+    overflow: hidden;
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.gallery-hero {
+    min-height: 430px;
+    background:
+        linear-gradient(
+            rgba(25, 13, 21, 0.72),
+            rgba(25, 13, 21, 0.78)
+        ),
+        url("https://images.unsplash.com/photo-1632345031435-8727f6897d53?w=1600")
+        center/cover no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 70px 20px;
+    position: relative;
+}
+
+.gallery-hero::after {
+    content: "";
+    position: absolute;
+    inset: 15px;
+    border: 1px solid rgba(214, 183, 121, 0.35);
+    pointer-events: none;
+}
+
+.gallery-hero-content {
+    max-width: 750px;
+    position: relative;
+    z-index: 1;
+}
+
+.gallery-hero-content span,
+.gallery-intro > span {
+    color: #D6B779;
+    letter-spacing: 4px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.gallery-hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(42px, 6vw, 68px);
+    color: #F6EAE5;
+    margin: 22px 0;
+    font-weight: 400;
+}
+
+.gallery-hero h1 i {
+    color: #D6B779;
+    font-weight: 400;
+}
+
+.gallery-hero p {
+    color: #E2CFD2;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+    line-height: 1.9;
+}
+
+/* =========================================
+   INTRO SECTION
+========================================= */
+
+.gallery-intro {
+    text-align: center;
+    padding: 95px 20px 65px;
+    max-width: 850px;
+    margin: auto;
+}
+
+.gallery-intro > span {
+    color: #D6B779;
+}
+
+.gallery-intro h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(30px, 4vw, 46px);
+    margin: 20px 0;
+    color: #F6EAE5;
+    font-weight: 400;
+}
+
+.gallery-intro h2 i {
+    color: #C88F9B;
+    font-weight: 400;
+}
+
+.gallery-intro p {
+    color: #C5ADB6;
+    font-size: 15px;
+    line-height: 1.9;
+    max-width: 580px;
+    margin: auto;
+}
+
+/* =========================================
+   GALLERY GRID
+========================================= */
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 10px 8% 110px;
+    max-width: 1600px;
+    margin: auto;
+}
+
+.gallery-card {
+    overflow: hidden;
+    background: #30202A;
+    border: 1px solid rgba(214, 183, 121, 0.22);
+    transition: transform 0.4s ease, border-color 0.4s ease;
+}
+
+.gallery-card:hover {
+    transform: translateY(-8px);
+    border-color: #D6B779;
+}
+
+.gallery-image {
+    height: 390px;
+    position: relative;
+    overflow: hidden;
+    background: #30202A;
+}
+
+.gallery-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.8s ease;
+}
+
+.gallery-card:hover .gallery-image img {
+    transform: scale(1.1);
+}
+
+/* =========================================
+   IMAGE OVERLAY
+========================================= */
+
+.gallery-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-start;
+    padding: 30px;
+
+    background: linear-gradient(
+        transparent 20%,
+        rgba(25, 13, 21, 0.25) 45%,
+        rgba(25, 13, 21, 0.94) 100%
+    );
+
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.gallery-card:hover .gallery-overlay {
+    opacity: 1;
+}
+
+.gallery-overlay span {
+    color: #D6B779;
+    font-size: 10px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.gallery-overlay h3 {
+    color: #FFF9F5;
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-weight: 400;
+    margin: 12px 0;
+}
+
+.gallery-decoration {
+    color: #D6B779;
+    font-size: 27px;
+}
+
+/* =========================================
+   BOTTOM BANNER
+========================================= */
+
+.gallery-bottom {
+    background:
+        linear-gradient(
+            120deg,
+            #30202A,
+            #1A0E16,
+            #422535
+        );
+
+    text-align: center;
+    padding: 95px 20px;
+    border-top: 1px solid rgba(214, 183, 121, 0.25);
+    border-bottom: 1px solid rgba(214, 183, 121, 0.25);
+}
+
+.gallery-bottom > span {
+    color: #D6B779;
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.gallery-bottom h2 {
+    color: #F6EAE5;
+    font-family: Georgia, serif;
+    font-size: clamp(32px, 4vw, 48px);
+    margin: 23px 0 16px;
+    font-weight: 400;
+}
+
+.gallery-bottom h2 i {
+    color: #D6B779;
+    font-weight: 400;
+}
+
+.gallery-bottom p {
+    color: #C5ADB6;
+    margin-bottom: 32px;
+    font-size: 15px;
+}
+
+.gallery-bottom a {
+    display: inline-block;
+    background: #D6B779;
+    color: #21131C;
+    text-decoration: none;
+    padding: 15px 38px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    border: 1px solid #D6B779;
+    transition: all 0.35s ease;
+}
+
+.gallery-bottom a:hover {
+    background: transparent;
+    color: #D6B779;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        padding-left: 5%;
+        padding-right: 5%;
+        gap: 20px;
+    }
+
+    .gallery-image {
+        height: 350px;
+    }
+
+    .gallery-overlay {
+        opacity: 1;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .gallery-hero {
+        min-height: 350px;
+        padding: 60px 20px;
+    }
+
+    .gallery-hero::after {
+        inset: 10px;
+    }
+
+    .gallery-hero-content span,
+    .gallery-intro > span {
+        letter-spacing: 2.5px;
+    }
+
+    .gallery-intro {
+        padding: 70px 22px 45px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        padding: 10px 7% 75px;
+        gap: 22px;
+    }
+
+    .gallery-image {
+        height: 390px;
+    }
+
+    .gallery-overlay {
+        opacity: 1;
+        padding: 24px;
+    }
+
+    .gallery-overlay h3 {
+        font-size: 25px;
+    }
+
+    .gallery-bottom {
+        padding: 75px 20px;
+    }
+
+    .gallery-bottom > span {
+        letter-spacing: 2px;
+        font-size: 10px;
+    }
+}

@@ -1,0 +1,220 @@
+
+/* =================================
+   NAILORA - LUXURY NAVBAR
+================================= */
+
+.nailora-navbar {
+    background: #351B27;
+    padding: 15px 0;
+    border-bottom: 1px solid rgba(214, 183, 121, 0.22);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    transition: all 0.4s ease;
+}
+
+.nailora-navbar:hover {
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.16);
+}
+
+.nailora-container {
+    max-width: 1380px;
+}
+
+/* BRAND LOGO */
+
+.nailora-brand,
+.nailora-brand:hover {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0;
+    text-decoration: none;
+}
+
+.nailora-logo {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #D6B779;
+    color: #351B27;
+    font-family: Georgia, serif;
+    font-size: 29px;
+    font-weight: bold;
+    border-radius: 50% 50% 5px 50%;
+    transition: all 0.4s ease;
+}
+
+.nailora-brand:hover .nailora-logo {
+    transform: rotate(-12deg);
+    box-shadow: 0 0 20px rgba(214, 183, 121, 0.35);
+}
+
+.brand-details {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.3;
+}
+
+.brand-details strong {
+    color: #FFF9F5;
+    font-family: Georgia, serif;
+    font-size: 22px;
+    letter-spacing: 3px;
+}
+
+.brand-details small {
+    color: #D6B779;
+    font-size: 8px;
+    letter-spacing: 2px;
+    margin-top: 4px;
+}
+
+/* NAVIGATION LINKS */
+
+.nailora-links {
+    gap: 15px;
+    align-items: center;
+}
+
+.nailora-links .nav-link {
+    color: #FFF9F5;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    padding: 12px 13px !important;
+    position: relative;
+    transition: all 0.35s ease;
+}
+
+.nailora-links .nav-link::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 3px;
+    left: 13px;
+    background: #D6B779;
+    transition: width 0.35s ease;
+}
+
+.nailora-links .nav-link:hover,
+.nailora-links .nav-link.active {
+    color: #D6B779;
+}
+
+.nailora-links .nav-link:hover::after,
+.nailora-links .nav-link.active::after {
+    width: calc(100% - 26px);
+}
+
+/* BOOK APPOINTMENT BUTTON */
+
+.nailora-book-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+    padding: 13px 21px;
+    background: #D6B779;
+    color: #351B27;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    border: 1px solid #D6B779;
+    transition: all 0.4s ease;
+}
+
+.nailora-book-btn span {
+    font-size: 17px;
+    transition: transform 0.35s ease;
+}
+
+.nailora-book-btn:hover {
+    background: transparent;
+    color: #D6B779;
+    box-shadow: 0 5px 20px rgba(214, 183, 121, 0.12);
+}
+
+.nailora-book-btn:hover span {
+    transform: translate(4px, -4px);
+}
+
+/* MOBILE TOGGLER */
+
+.nailora-toggler {
+    border: 1px solid rgba(214, 183, 121, 0.6) !important;
+    padding: 8px 10px;
+    box-shadow: none !important;
+}
+
+.nailora-toggler .navbar-toggler-icon {
+    filter: invert(80%) sepia(28%) saturate(450%)
+        hue-rotate(355deg) brightness(90%);
+}
+
+/* COLLAPSED MENU */
+
+.nailora-navbar .navbar-collapse {
+    background: #351B27;
+}
+
+.nailora-navbar .navbar-collapse.show {
+    padding-bottom: 12px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 991px) {
+
+    .nailora-navbar {
+        padding: 12px 0;
+    }
+
+    .nailora-links {
+        align-items: flex-start;
+        gap: 3px;
+        padding: 20px 0;
+    }
+
+    .nailora-links .nav-link {
+        display: inline-block;
+        width: fit-content;
+        padding: 11px 5px !important;
+    }
+
+    .nailora-links .nav-link::after {
+        left: 5px;
+    }
+
+    .nailora-links .nav-link:hover::after,
+    .nailora-links .nav-link.active::after {
+        width: 45px;
+    }
+
+    .nailora-book-btn {
+        margin-bottom: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .nailora-logo {
+        width: 42px;
+        height: 42px;
+        font-size: 25px;
+    }
+
+    .brand-details strong {
+        font-size: 19px;
+    }
+
+    .brand-details small {
+        font-size: 7px;
+        letter-spacing: 1.5px;
+    }
+}

@@ -1,0 +1,389 @@
+
+/* =========================================
+   NAILORA - SERVICES PAGE
+   DARK PLUM LUXURY THEME
+========================================= */
+
+.services-page {
+    background: #21131C;
+    color: #F6EAE5;
+    overflow: hidden;
+}
+
+/* =========================================
+   SERVICES HERO
+========================================= */
+
+.services-hero {
+    min-height: 430px;
+    background:
+        linear-gradient(
+            rgba(24, 13, 20, 0.72),
+            rgba(24, 13, 20, 0.84)
+        ),
+        url("https://images.unsplash.com/photo-1610992015732-2449b76344bc?w=1600")
+        center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 75px 20px;
+    position: relative;
+}
+
+.services-hero::after {
+    content: "";
+    position: absolute;
+    inset: 18px;
+    border: 1px solid rgba(214, 183, 121, 0.25);
+    pointer-events: none;
+}
+
+.services-hero > div {
+    position: relative;
+    z-index: 1;
+}
+
+.services-hero span,
+.services-intro > span,
+.services-quote > span {
+    color: #D6B779;
+    font-size: 11px;
+    letter-spacing: 4px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.services-hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(42px, 6vw, 74px);
+    color: #FFF9F5;
+    margin: 24px 0;
+    font-weight: 400;
+    line-height: 1.15;
+}
+
+.services-hero h1 i,
+.services-intro h2 i,
+.services-quote h2 i {
+    color: #D6B779;
+    font-weight: 400;
+}
+
+.services-hero p {
+    color: #E5D4D6;
+    letter-spacing: 1px;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* =========================================
+   SERVICES INTRO
+========================================= */
+
+.services-intro {
+    text-align: center;
+    padding: 100px 20px 65px;
+    background: #21131C;
+}
+
+.services-intro > span {
+    color: #D6B779;
+}
+
+.services-intro h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(32px, 4vw, 49px);
+    margin: 22px 0;
+    color: #FFF9F5;
+    font-weight: 400;
+}
+
+.services-intro h2 i {
+    color: #D6B779;
+}
+
+.services-intro p {
+    color: #C7B2B9;
+    font-size: 14px;
+    line-height: 1.9;
+    max-width: 650px;
+    margin: auto;
+}
+
+/* =========================================
+   SERVICES GRID
+========================================= */
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px 27px;
+    padding: 20px 8% 110px;
+    background: #21131C;
+}
+
+/* SERVICE CARD */
+
+.service-card {
+    background: linear-gradient(
+        145deg,
+        #30202A,
+        #24151F
+    );
+    border: 1px solid rgba(214, 183, 121, 0.18);
+    transition: all 0.4s ease;
+    overflow: hidden;
+    position: relative;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    border-color: rgba(214, 183, 121, 0.65);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.3);
+}
+
+/* SERVICE IMAGE */
+
+.service-image {
+    height: 290px;
+    position: relative;
+    overflow: hidden;
+    background: #351B27;
+}
+
+.service-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(24, 13, 20, 0.28),
+        transparent 45%
+    );
+    pointer-events: none;
+}
+
+.service-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.7s ease;
+}
+
+.service-card:hover .service-image img {
+    transform: scale(1.09);
+}
+
+/* SERVICE NUMBER */
+
+.service-number {
+    position: absolute;
+    top: 18px;
+    left: 18px;
+    z-index: 2;
+    background: #D6B779;
+    color: #21131C;
+    padding: 10px 15px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+/* SERVICE INFO */
+
+.service-info {
+    padding: 28px 25px;
+}
+
+.service-info h3 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    color: #FFF9F5;
+    margin-bottom: 14px;
+    font-weight: 400;
+}
+
+.service-info p {
+    color: #BDAAB2;
+    font-size: 13px;
+    line-height: 1.9;
+    min-height: 75px;
+}
+
+/* SERVICE BOTTOM */
+
+.service-bottom {
+    border-top: 1px solid rgba(214, 183, 121, 0.17);
+    padding-top: 19px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.service-bottom span {
+    color: #D6B779;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.service-bottom a {
+    color: #FFF9F5;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+.service-bottom a:hover {
+    color: #D6B779;
+}
+
+/* =========================================
+   SERVICES QUOTE / FINAL BANNER
+========================================= */
+
+.services-quote {
+    background: linear-gradient(
+        135deg,
+        #351B27,
+        #21131C 70%,
+        #422535
+    );
+    padding: 100px 20px;
+    text-align: center;
+    position: relative;
+}
+
+.services-quote::before {
+    content: "";
+    position: absolute;
+    inset: 20px;
+    border: 1px solid rgba(214, 183, 121, 0.2);
+    pointer-events: none;
+}
+
+.services-quote > span,
+.services-quote h2,
+.services-quote a {
+    position: relative;
+    z-index: 1;
+}
+
+.services-quote h2 {
+    color: #FFF9F5;
+    font-family: Georgia, serif;
+    font-size: clamp(32px, 4vw, 49px);
+    font-weight: 400;
+    line-height: 1.3;
+    margin: 25px auto 35px;
+    max-width: 800px;
+}
+
+.services-quote a {
+    display: inline-block;
+    color: #21131C;
+    background: #D6B779;
+    border: 1px solid #D6B779;
+    padding: 16px 38px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    transition: all 0.35s ease;
+}
+
+.services-quote a:hover {
+    background: transparent;
+    color: #D6B779;
+    transform: translateY(-3px);
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1100px) {
+    .services-grid {
+        gap: 25px 20px;
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+    .service-info {
+        padding: 25px 20px;
+    }
+}
+
+@media (max-width: 900px) {
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .service-image {
+        height: 270px;
+    }
+}
+
+@media (max-width: 600px) {
+    .services-hero {
+        min-height: 350px;
+        padding: 60px 25px;
+    }
+
+    .services-hero::after {
+        inset: 12px;
+    }
+
+    .services-hero h1 {
+        font-size: 40px;
+    }
+
+    .services-intro {
+        padding: 70px 22px 45px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        padding: 10px 7% 75px;
+    }
+
+    .service-image {
+        height: 300px;
+    }
+
+    .service-info {
+        padding: 27px 23px;
+    }
+
+    .services-quote {
+        padding: 75px 22px;
+    }
+
+    .services-quote::before {
+        inset: 12px;
+    }
+}
+
+@media (max-width: 400px) {
+    .services-hero h1 {
+        font-size: 34px;
+    }
+
+    .service-info h3 {
+        font-size: 22px;
+    }
+
+    .service-image {
+        height: 260px;
+    }
+}

@@ -1,0 +1,75 @@
+
+/* =================================
+   NAILORA - GLOBAL APP STYLING
+================================= */
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+body {
+  margin: 0;
+  background: #FFF9F5;
+  color: #351B27;
+}
+
+.app-container {
+  width: 100%;
+  overflow: hidden;
+}
+
+a {
+  transition: all 0.3s ease;
+}
+
+button {
+  font-family: inherit;
+  transition: all 0.3s ease;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Global selection */
+
+::selection {
+  background: #542B3A;
+  color: #FFF9F5;
+}
+
+/* Smooth scrolling */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Page entrance animation */
+
+@keyframes fadeInUp {
+  from {
+      opacity: 0;
+      transform: translateY(25px);
+  }
+
+  to {
+      opacity: 1;
+      transform: translateY(0);
+  }
+}
+
+/* Global section spacing */
+
+section {
+  position: relative;
+}
+
+/* Responsive images */
+
+@media (max-width: 768px) {
+  .app-container {
+      overflow: hidden;
+  }
+}

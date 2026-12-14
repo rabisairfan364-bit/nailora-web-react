@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+/* =================================
+   NAILORA - GLOBAL DESIGN SYSTEM
+================================= */
+
+:root {
+  --burgundy: #351B27;
+  --rosewood: #542B3A;
+  --champagne: #D6B779;
+  --ivory: #FFF9F5;
+  --dusty-rose: #C88F9B;
+
+  --text-dark: #351B27;
+  --text-muted: #806B70;
+
+  --border-soft: #E9DAD5;
+  --background-soft: #F5EAE5;
+
+  --font-heading: Georgia, 'Times New Roman', serif;
+  --font-body: 'Poppins', sans-serif;
+}
+
+/* Base styling */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--ivory);
+  color: var(--text-dark);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* Typography */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  color: var(--burgundy);
+  font-weight: 500;
+}
+
+p {
+  margin-top: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* Form elements */
+
+input,
+textarea,
+select,
+button {
+  font: inherit;
+}
+
+/* Images */
+
+img {
+  max-width: 100%;
+}
+
+/* Scrollbar */
+
+html {
+  scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar {
+  width: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--ivory);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--rosewood);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--champagne);
+}
